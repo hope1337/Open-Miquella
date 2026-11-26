@@ -7,6 +7,49 @@ English study notes, and review cards with spaced intervals.
 Application ID: `org.miquella.open`. This app installs alongside the personal Miquella
 app and uses separate private storage. Version 0.1.1 removes the initial OCR integration.
 
+## App demo
+
+Actual captures from version 0.1.1 on an Android emulator. The dictionary screens
+use the external **MOE Taiwan starter pack (200 readings)**; the review screen uses
+a sample learner card. No dictionary or model weights are bundled in the APK.
+
+<table>
+  <tr>
+    <th>Search Traditional Chinese or Pinyin</th>
+    <th>Read the original dictionary entry</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/dictionary.png" width="280" alt="Pinyin search for zheng hou returning 徵候 with Pinyin, Zhuyin, and its MOE definition"></td>
+    <td><img src="docs/images/word-detail.png" width="280" alt="Word details showing pronunciation and the unchanged original MOE definition"></td>
+  </tr>
+  <tr>
+    <th>Review your own study cards</th>
+    <th>Watch stroke order (animated GIF)</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/review.png" width="280" alt="A sample study card for 測試 with Show answer, Edit card, and Create a card controls"></td>
+    <td><img src="docs/images/stroke-order.gif" width="280" alt="Actual playback of the 15 strokes of 徵 using original MOE stroke data"></td>
+  </tr>
+  <tr>
+    <th>Select a separate data pack</th>
+    <th>Use the installed library offline</th>
+  </tr>
+  <tr>
+    <td><img src="docs/images/import-picker.png" width="280" alt="Android document picker selecting the moe-starter-v1.miquella.zip file from Downloads"></td>
+    <td><img src="docs/images/data-installed.png" width="280" alt="Data screen confirming installation of MOE Taiwan starter with 200 readings"></td>
+  </tr>
+</table>
+
+**Try the import flow:** copy or download a `.miquella.zip` pack to your phone,
+leave it zipped, then open **Data → Install a dictionary pack** and select the file.
+The app checks the pack before activating it; study cards are stored separately.
+
+The stroke animation renders original XML from 中華民國教育部
+(CC BY-NC-ND 3.0 Taiwan). Dictionary text retains its separate MOE license;
+see [data provenance](docs/DATA_PROVENANCE.md). English meanings and independent
+generated examples are not supplied in this demo. The **Listen** button uses an
+installed offline device voice, not a bundled recording. OCR remains a placeholder.
+
 ## Current features
 
 - Dictionary lookup with distinct readings, Pinyin and Zhuyin.
@@ -31,7 +74,8 @@ Install the appropriate debug APK for Android 9+, then open **Data → Install a
  dictionary pack** and select a `.miquella.zip` file. Full MOE and starter packs are
 built separately under the Git-ignored `artifacts/packs/` directory. No dictionary,
 stroke corpus, recorded audio or model is bundled in the APK or source archive.
-Nothing has been published to GitHub, Hugging Face or Drive yet.
+Dictionary packs are not yet hosted publicly on Hugging Face or Drive.
+They can currently be built locally and transferred to the phone.
 
 ## Build and verify
 
