@@ -1,0 +1,46 @@
+# Gradle / Android Studio / local machine
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+.externalNativeBuild/
+.cxx/
+
+# Locally generated exports, test devices and validation artifacts
+artifacts/
+.original-source-hashes.json
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dictionary data, model weights and compiled distributions
+*.db
+*.db-*
+*.sqlite*
+*.onnx
+*.gguf
+*.mnn
+*.tflite
+*.safetensors
+*.pt
+*.pth
+*.zip
+*.apk
+*.aab
+*.apks
+*.pending
+
+# Credentials, signing keys and editor/OS files
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+*.log

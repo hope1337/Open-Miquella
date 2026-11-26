@@ -1,0 +1,7 @@
+Miquella Open
+Independent English-language edition of the personal Miquella learning app.
+Code: Apache License 2.0. Android/AndroidX dependencies retain upstream licenses.
+MOE dictionary and stroke data are distributed separately, not under the code license.
+Attribution: 中華民國教育部.
+MOE text: CC BY-ND 3.0 Taiwan. MOE strokes: CC BY-NC-ND 3.0 Taiwan.
+See docs/DATA_PROVENANCE.md and each pack's manifest and NOTICE.txt.
